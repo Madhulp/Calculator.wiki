@@ -1,4 +1,3 @@
-![Calculator](file:///C:/Users/HP/Downloads/Full%20Stack%20Web%20Development/Madhul_fp04_162/unit-2/sprint-3/day-2/we/masai%20calculator%20returns%20dom.html)
-Welcome to the Calculator wiki!
 
-file:///C:/Users/HP/Downloads/Full%20Stack%20Web%20Development/Madhul_fp04_162/unit-2/sprint-3/day-2/we/masai%20calculator%20returns%20dom.html
+![Screenshot (1710)](https://user-images.githubusercontent.com/105882775/181204041-8a40e006-51df-4f70-be0c-4f530d33d204.png)
+
